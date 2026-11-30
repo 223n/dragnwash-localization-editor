@@ -84,7 +84,7 @@ jobs:
 
       - name: Nodeを用意
         # 版を package.json から読むのに使う。セルフホストのランナーに Node が無くても動く
-        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '22'
 
@@ -136,7 +136,7 @@ jobs:
 
       - name: Goを用意
         # 配布するバイナリを作るために要る。版は go.mod の go 行に従う
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           # ここで作るものは配布物になる。他のブランチの実行が書き込めるキャッシュは持ち込まない。
